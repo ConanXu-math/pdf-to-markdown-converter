@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+
+*.pdf
+*_converted/
+outputs_markdown/
+mineru/
+paper.md
+conversion_report.json
